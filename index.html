@@ -405,16 +405,14 @@ btnElement.classList.add("correct");
 xp += 20;
 document.getElementById("xp-count").innerText = xp;
 feedback.className = "feedback-box show feedback-correct";
-feedback.innerHTML = "Отлично! +20 XP
-" + q.hint;
+feedback.innerHTML = "Отлично! +20 XP" + q.hint;
 } else {
 btnElement.classList.add("wrong");
 buttons[q.correct].classList.add("correct");
 lives--;
 updateLives();
 feedback.className = "feedback-box show feedback-wrong";
-feedback.innerHTML = "Ошибка! -1 жизнь
-" + q.hint;
+feedback.innerHTML = "Ошибка! -1 жизнь" + q.hint;
 }
 document.getElementById("next-btn").style.display = "block";
 }
